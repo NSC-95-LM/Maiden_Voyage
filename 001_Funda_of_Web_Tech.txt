@@ -1,0 +1,94 @@
+MERN STACK
+Task 1: Lecture 4
+
+MEAN Stack
+	>> M: MongoDB (Database)
+	>> E: ExpressJS (Back-end)
+	>> A: Angular (Front-End)
+	>> N: NodeJS (Back-End)
+
+Three Pillars
+	>> HTML: Hyper Text Markup Language
+	>> CSS: Cascading Style Sheets
+	>> JS: JavaScript
+
+Other Stacks
+	>> MEAN, MERN (R: ReactJS), Java Full Stack
+
+Web Dev
+	>> Building/Developers Team
+	>> Testing Team (Manual Testers / Automated Testers)
+	>> Hosting Team (DevOps Team)
+	>> Maintenance Team / Support Team
+
+SDLC (Software Development Life Cycle):
+	>> Waterfall Model
+	>> Agile Model
+	>> Spiral Model
+	>> Iterative Model
+	>> Incremental Model
+	>> V Shaped Model
+	>> RAD (Rapid Application Development) Model
+
+Not link but - URL (Uniform Resource Locator)
+	>> https://www.instagram.com/
+	>> https://education.rohanAcademy.edu/FullStack
+
+	https:// = Protocol
+	.rohanAcademy = Server / Domain Name
+	Education = Sub-Domain
+	.edu = TLD (Top Level Domain)
+	/FullStack = Path / Location
+
+Protocol: Set of Rules/Instructions
+		http	:	Hyper Text Transfer Protocol (for open free websites)
+		https	:	Hyper Text Transfer Protocol Secure (needed when using credentials)
+		tcp		:	Transmission Control Protocol
+		udp		:	User Datagram Protocol
+		smtp	:	Simple Mail Transfer Protocol
+		ftp		:	File Transfer Protocol
+		ip		:	Internet Protocol
+
+Protocol:
+>> Client / Web Page ---------- (uName & uPwd) ---------- Instagram Server
+								Encrypted by https
+	>> SSL (Secure Socket Layer) Certification
+
+Server / Domain Name:
+	>> Unique Identifier (Unique Identification Purpose)
+		>> Google, Amazon, Instagram, Oracle
+
+Sub-Domain Name:
+	>> gMeet	>> Amazon Shopping
+	>> gMaps	>> AWS
+	>> gDrive
+	>> Gmail
+	>> gPhotos
+	>> gFiles
+	>> gChrome
+	>> gCalendar
+	>> gPay
+
+TLD (Top Level Domain):
+	>> Amazon.in (India)
+>> Amazon.com (Commercial)
+>> Amazon.edu (Education)
+>> Amazon.org (Organisation)
+>> Amazon.uk (United Kingdoms)
+	Bisleri		Adidas		Nike
+	Bysleri		Abibas		Nyke
+	Biisleri	Adibas
+	Bislari
+
+Editors
+	>> Offline Editors:
+		>> Notepad
+		>> Notepad++
+		>> Sublime
+		>> Open Brackets
+		>> VS Code
+
+	>> Online Editors:
+		>> CodeSpace
+		>> CodeSandbox (GitHub – Same as VS Code just Online)
+

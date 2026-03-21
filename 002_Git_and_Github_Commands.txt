@@ -1,0 +1,42 @@
+MERN STACK
+Task 1: Lecture 5
+
+Git >> Version Control
+
+	V1
+	V2
+	V3
+New	V4
+
+>> It is distributed (on Cloud)
+>> Collaboration
+>> Tracking Changes
+>> Recovery
+
+https://git-scm.com/downloads
+
+>> GitHub
+>> BitBucket
+>> GitLabs
+>> GitPod
+
+Only for the First Time – to be run Commands – to Configure the GitHub in our system
+git config –global user.name “NSC-95-LM”
+git config –global user.email “chauhan.nishesh@outlook.com”
+git config –global color.ui auto
+
+>> Mandatory Commands:
+	>> git init
+	>> git remote add origin https://github.com/NSC-95-LM/Maiden_Voyage.git
+	>> git pull origin main
+	>> git status
+
+	>> git add 001_Funda_of_Web_Tech 002_Git_and_Github_Commands // git add .
+	>> git status
+	>> git commit -m “<Commit_Message>”
+	>> git push
+
+Create a new branch
+	>> git checkout -b “<branch_name>”
+
+	
